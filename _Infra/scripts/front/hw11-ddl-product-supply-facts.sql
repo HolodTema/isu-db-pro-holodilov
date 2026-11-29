@@ -32,5 +32,16 @@ begin
             alter column id set default nextval('seq_product_supply_facts');
     end;
 
+    begin
+        comment on table product_supply_facts is 'Таблица фактов закупки продуктов по временным меткам';
+        comment on column product_supply_facts.id is 'Код закупки';
+        comment on column product_supply_facts.product_id is 'Код продукта';
+        comment on column product_supply_facts.unit_id is 'Код единицы измерения';
+        comment on column product_supply_facts.category_id is 'Код категории продуктов';
+        comment on column product_supply_facts.vendor_id is 'Код поставщика';
+        comment on column product_supply_facts.amount is 'Количество купленных продуктов';
+        comment on column product_supply_facts.cost is 'Стоимость закупки продуктов';
+        comment on column product_supply_facts.time_id is 'Код временной метки. Начало или конец месяца';
+    end;
 end $$;
 
