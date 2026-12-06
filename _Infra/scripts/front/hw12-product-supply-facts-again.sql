@@ -21,16 +21,12 @@ begin
         alter table product_supply_facts
             add constraint fk_product_id
                 foreign key (product_id) references products(id),
-
             add constraint fk_unit_id
                 foreign key (unit_id) references units(id),
-
             add constraint fk_category_id
                 foreign key (category_id) references categories(id),
-
             add constraint fk_vendor_id
                 foreign key (vendor_id) references vendors(id),
-
             add constraint fk_time_id
                 foreign key (time_id) references time(id);
     end;
